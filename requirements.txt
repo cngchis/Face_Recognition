@@ -1,0 +1,12 @@
+torch==2.8.0 
+torchvision==0.23.0 
+torchaudio==2.8.0
+opencv-python
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+jupyterlab
+notebook
+tqdm
